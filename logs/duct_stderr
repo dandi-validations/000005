@@ -1,0 +1,183 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:09:32,939 [    INFO] Validating 148 files
+2026-12-13 02:09:47,560 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:47,742 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:47,750 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:47,779 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:47,943 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:48,270 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:48,403 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:48,669 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:52,247 [    INFO] [1/148] sub-anm318530/sub-anm318530_ses-20151127_obj-1fcuw2c_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:09:54,364 [    INFO] [2/148] sub-anm318530/sub-anm318530_ses-20151127_obj-1qoeopw_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:09:54,593 [    INFO] [3/148] sub-anm300172/sub-anm300172_ses-20150908_obj-n5zk5z_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:09:55,868 [    INFO] [4/148] sub-anm318530/sub-anm318530_ses-20151127_obj-h9a8vz_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:09:56,118 [    INFO] [5/148] sub-anm300172/sub-anm300172_ses-20150904_obj-i507gc_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:09:56,217 [    INFO] [6/148] sub-anm318530/sub-anm318530_ses-20151127_obj-1sp1rkm_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:10:02,915 [    INFO] [7/148] sub-anm236461/sub-anm236461_ses-20140212_behavior+icephys.nwb: 3 issues
+2026-12-13 02:10:04,237 [    INFO] [8/148] sub-anm318530/sub-anm318530_ses-20151128_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:10:05,246 [    INFO] [9/148] sub-anm300172/sub-anm300172_ses-20150905_obj-d9v8tb_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:05,699 [    INFO] [10/148] sub-anm236461/sub-anm236461_ses-20140210_behavior+icephys.nwb: 3 issues
+2026-12-13 02:10:06,508 [    INFO] [11/148] sub-anm300172/sub-anm300172_ses-20150904_obj-66q50a_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:08,531 [    INFO] [12/148] sub-anm300172/sub-anm300172_ses-20150908_obj-6szkf6_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:10,649 [    INFO] [13/148] sub-anm300172/sub-anm300172_ses-20150905_obj-wwa1h1_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:15,191 [    INFO] [14/148] sub-anm266945/sub-anm266945_ses-20141219_obj-phfefi_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:18,301 [    INFO] [15/148] sub-anm266945/sub-anm266945_ses-20141221_obj-1vgsemf_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:18,363 [    INFO] [16/148] sub-anm184389/sub-anm184389_ses-20130213_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:10:18,726 [    INFO] [17/148] sub-anm184389/sub-anm184389_ses-20130207_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:10:21,258 [    INFO] [18/148] sub-anm184389/sub-anm184389_ses-20130212_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:10:21,874 [    INFO] [19/148] sub-anm266945/sub-anm266945_ses-20141221_obj-kmkao6_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:22,611 [    INFO] [20/148] sub-anm184389/sub-anm184389_ses-20130211_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:10:23,091 [    INFO] [21/148] sub-anm266945/sub-anm266945_ses-20141221_obj-1dull7b_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:28,491 [    INFO] [22/148] sub-anm266945/sub-anm266945_ses-20141220_obj-1g7fwne_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:29,550 [    INFO] [23/148] sub-anm266945/sub-anm266945_ses-20141222_obj-3ih8bb_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:32,503 [    INFO] [24/148] sub-anm266945/sub-anm266945_ses-20141220_obj-7o69ev_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:32,776 [    INFO] [25/148] sub-anm266945/sub-anm266945_ses-20141221_obj-164pjl4_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:35,279 [    INFO] [26/148] sub-anm266945/sub-anm266945_ses-20141222_obj-ianjb9_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:35,634 [    INFO] [27/148] sub-anm266945/sub-anm266945_ses-20141219_obj-8usfup_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:36,165 [    INFO] [28/148] sub-anm244028/sub-anm244028_ses-20141022_obj-pk7b0u_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:37,581 [    INFO] [29/148] sub-anm266945/sub-anm266945_ses-20141220_obj-1weu110_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:38,065 [    INFO] [30/148] sub-anm244028/sub-anm244028_ses-20141022_obj-1fh0v5i_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:39,202 [    INFO] [31/148] sub-anm244028/sub-anm244028_ses-20141021_obj-mgzxl0_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:45,627 [    INFO] [32/148] sub-anm199552/sub-anm199552_ses-20130608_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:45,788 [    INFO] [33/148] sub-anm244028/sub-anm244028_ses-20141021_obj-xh7qt7_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:45,829 [    INFO] [34/148] sub-anm199552/sub-anm199552_ses-20130601_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:46,336 [    INFO] [35/148] sub-anm199552/sub-anm199552_ses-20130603_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:46,580 [    INFO] [36/148] sub-anm199552/sub-anm199552_ses-20130602_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:46,662 [    INFO] [37/148] sub-anm244028/sub-anm244028_ses-20141021_obj-12pmbpu_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:47,725 [    INFO] [38/148] sub-anm199552/sub-anm199552_ses-20130606_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:49,106 [    INFO] [39/148] sub-anm199552/sub-anm199552_ses-20130604_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:10:53,947 [    INFO] [40/148] sub-anm230103/sub-anm230103_ses-20140131_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:54,724 [    INFO] [41/148] sub-anm266951/sub-anm266951_ses-20141201_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:10:56,907 [    INFO] [42/148] sub-anm318532/sub-anm318532_ses-20151125_obj-ombqp3_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:10:57,998 [    INFO] [43/148] sub-anm318532/sub-anm318532_ses-20151125_obj-1nndczg_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:10:58,070 [    INFO] [44/148] sub-anm230103/sub-anm230103_ses-20140130_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:00,178 [    INFO] [45/148] sub-anm305599/sub-anm305599_ses-20150915_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:02,842 [    INFO] [46/148] sub-anm318532/sub-anm318532_ses-20151125_obj-1ny7mes_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:02,855 [    INFO] [47/148] sub-anm281592/sub-anm281592_ses-20150309_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:06,599 [    INFO] [48/148] sub-anm318532/sub-anm318532_ses-20151125_obj-1jha843_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:08,126 [    INFO] [49/148] sub-anm318532/sub-anm318532_ses-20151125_obj-1kqnryo_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:10,200 [    INFO] [50/148] sub-anm281592/sub-anm281592_ses-20150308_obj-pqe4n1_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:11,572 [    INFO] [51/148] sub-anm281592/sub-anm281592_ses-20150308_obj-10s9lks_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:12,802 [    INFO] [52/148] sub-anm260074/sub-anm260074_ses-20141016_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:14,833 [    INFO] [53/148] sub-anm203464/sub-anm203464_ses-20130705_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:11:15,434 [    INFO] [54/148] sub-anm244024/sub-anm244024_ses-20141112_obj-vigb9a_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:16,727 [    INFO] [55/148] sub-anm244024/sub-anm244024_ses-20141111_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:17,593 [    INFO] [56/148] sub-anm203464/sub-anm203464_ses-20130702_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:11:18,859 [    INFO] [57/148] sub-anm244024/sub-anm244024_ses-20141112_obj-ccdfim_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:19,599 [    INFO] [58/148] sub-anm244024/sub-anm244024_ses-20141201_obj-wv1yrj_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:22,825 [    INFO] [59/148] sub-anm244024/sub-anm244024_ses-20141201_obj-11kcus2_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:23,353 [    INFO] [60/148] sub-anm244024/sub-anm244024_ses-20141203_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:23,796 [    INFO] [61/148] sub-anm244024/sub-anm244024_ses-20141112_obj-b6yggg_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:26,080 [    INFO] [62/148] sub-anm244024/sub-anm244024_ses-20141130_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:26,154 [    INFO] [63/148] sub-anm244024/sub-anm244024_ses-20141112_obj-oqgb91_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:28,940 [    INFO] [64/148] sub-anm230107/sub-anm230107_ses-20130922_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:33,181 [    INFO] [65/148] sub-anm300170/sub-anm300170_ses-20150918_obj-1c4fz8_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:33,883 [    INFO] [66/148] sub-anm300170/sub-anm300170_ses-20150918_obj-1djmq21_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:34,850 [    INFO] [67/148] sub-anm281589/sub-anm281589_ses-20150320_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:35,455 [    INFO] [68/148] sub-anm244025/sub-anm244025_ses-20141024_obj-j2jtgb_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:36,591 [    INFO] [69/148] sub-anm244025/sub-anm244025_ses-20141024_obj-ypkbmi_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:37,507 [    INFO] [70/148] sub-anm244025/sub-anm244025_ses-20141026_obj-1npw0ls_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:40,652 [    INFO] [71/148] sub-anm244025/sub-anm244025_ses-20141024_obj-1x7qioo_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:41,362 [    INFO] [72/148] sub-anm281589/sub-anm281589_ses-20150319_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:43,402 [    INFO] [73/148] sub-anm300170/sub-anm300170_ses-20150917_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:43,539 [    INFO] [74/148] sub-anm244025/sub-anm244025_ses-20141026_obj-13g3xip_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:51,768 [    INFO] [75/148] sub-anm260077/sub-anm260077_ses-20150304_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:52,846 [    INFO] [76/148] sub-anm260077/sub-anm260077_ses-20150301_obj-fmhxwt_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:53,379 [    INFO] [77/148] sub-anm260073/sub-anm260073_ses-20141008_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:54,143 [    INFO] [78/148] sub-anm260077/sub-anm260077_ses-20150301_obj-1ox41vu_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:54,572 [    INFO] [79/148] sub-anm308247/sub-anm308247_ses-20150930_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:11:56,773 [    INFO] [80/148] sub-anm199549/sub-anm199549_ses-20130605_behavior+ecephys.nwb: 24 issues
+2026-12-13 02:11:57,227 [    INFO] [81/148] sub-anm260073/sub-anm260073_ses-20141009_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:11:59,348 [    INFO] [82/148] sub-anm190963/sub-anm190963_ses-20130408_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:04,229 [    INFO] [83/148] sub-anm199549/sub-anm199549_ses-20130530_behavior+ecephys.nwb: 24 issues
+2026-12-13 02:12:04,781 [    INFO] [84/148] sub-anm186997/sub-anm186997_ses-20130321_behavior+ecephys.nwb: 24 issues
+2026-12-13 02:12:05,932 [    INFO] [85/148] sub-anm220466/sub-anm220466_ses-20140402_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:07,515 [    INFO] [86/148] sub-anm250509/sub-anm250509_ses-20140817_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:09,066 [    INFO] [87/148] sub-anm186997/sub-anm186997_ses-20130317_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:12:09,552 [    INFO] [88/148] sub-anm273341/sub-anm273341_ses-20150307_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:10,485 [    INFO] [89/148] sub-anm199549/sub-anm199549_ses-20130604_behavior+ecephys.nwb: 29 issues
+2026-12-13 02:12:12,200 [    INFO] [90/148] sub-anm220466/sub-anm220466_ses-20140403_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:18,367 [    INFO] [91/148] sub-anm260076/sub-anm260076_ses-20141015_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:19,577 [    INFO] [92/148] sub-anm273341/sub-anm273341_ses-20150308_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:20,759 [    INFO] [93/148] sub-anm236459/sub-anm236459_ses-20140325_behavior+icephys.nwb: 3 issues
+2026-12-13 02:12:21,292 [    INFO] [94/148] sub-anm223517/sub-anm223517_ses-20140401_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:22,679 [    INFO] [95/148] sub-anm300171/sub-anm300171_ses-20150828_obj-1yyvsw5_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:23,812 [    INFO] [96/148] sub-anm300171/sub-anm300171_ses-20150827_obj-dcd6om_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:25,750 [    INFO] [97/148] sub-anm300171/sub-anm300171_ses-20150827_obj-qlj97q_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:27,884 [    INFO] [98/148] sub-anm300171/sub-anm300171_ses-20150828_obj-m0rrs5_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:32,758 [    INFO] [99/148] sub-anm214848/sub-anm214848_ses-20131011_behavior+icephys.nwb: 3 issues
+2026-12-13 02:12:33,286 [    INFO] [100/148] sub-anm214848/sub-anm214848_ses-20131010_behavior+icephys.nwb: 3 issues
+2026-12-13 02:12:34,123 [    INFO] [101/148] sub-anm309008/sub-anm309008_ses-20150925_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:34,211 [    INFO] [102/148] sub-anm309008/sub-anm309008_ses-20150924_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:36,697 [    INFO] [103/148] sub-anm253096/sub-anm253096_ses-20140818_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:38,065 [    INFO] [104/148] sub-anm324650/sub-anm324650_ses-20160422_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:40,516 [    INFO] [105/148] sub-anm253096/sub-anm253096_ses-20140817_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:12:40,885 [    INFO] [106/148] sub-anm342684/sub-anm342684_ses-20160609_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:45,708 [    INFO] [107/148] sub-anm337496/sub-anm337496_ses-20160524_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:49,101 [    INFO] [108/148] sub-anm337495/sub-anm337495_ses-20160601_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:51,078 [    INFO] [109/148] sub-anm318531/sub-anm318531_ses-20151230_obj-meuyll_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:52,066 [    INFO] [110/148] sub-anm318531/sub-anm318531_ses-20151230_obj-1jbfh1x_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:55,951 [    INFO] [111/148] sub-anm260070/sub-anm260070_ses-20150218_obj-h5oir2_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:56,413 [    INFO] [112/148] sub-anm260070/sub-anm260070_ses-20150223_obj-vy6mbx_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:57,003 [    INFO] [113/148] sub-anm260070/sub-anm260070_ses-20150222_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:12:57,272 [    INFO] [114/148] sub-anm260070/sub-anm260070_ses-20150223_obj-t5wgzh_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:00,718 [    INFO] [115/148] sub-anm260070/sub-anm260070_ses-20150219_obj-1dodaf3_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:04,401 [    INFO] [116/148] sub-anm260070/sub-anm260070_ses-20150217_obj-2vta88_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:04,499 [    INFO] [117/148] sub-anm260070/sub-anm260070_ses-20150219_obj-trbrrk_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:06,451 [    INFO] [118/148] sub-anm273347/sub-anm273347_ses-20150224_obj-1h07z6p_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:07,326 [    INFO] [119/148] sub-anm273347/sub-anm273347_ses-20150224_obj-i6vwao_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:08,473 [    INFO] [120/148] sub-anm260070/sub-anm260070_ses-20150218_obj-vgzohl_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:10,194 [    INFO] [121/148] sub-anm307766/sub-anm307766_ses-20150910_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:10,444 [    INFO] [122/148] sub-anm260070/sub-anm260070_ses-20150217_obj-1p0sabo_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:10,758 [    INFO] [123/148] sub-anm236462/sub-anm236462_ses-20140210_behavior+icephys.nwb: 3 issues
+2026-12-13 02:13:13,421 [    INFO] [124/148] sub-anm307766/sub-anm307766_ses-20150909_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:16,032 [    INFO] [125/148] sub-anm234411/sub-anm234411_ses-20140216_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:16,399 [    INFO] [126/148] sub-anm236462/sub-anm236462_ses-20140214_behavior+icephys.nwb: 3 issues
+2026-12-13 02:13:17,192 [    INFO] [127/148] sub-anm196837/sub-anm196837_ses-20130830_behavior+icephys.nwb: 3 issues
+2026-12-13 02:13:21,257 [    INFO] [128/148] sub-anm273348/sub-anm273348_ses-20150226_obj-1m5xcbf_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:21,477 [    INFO] [129/148] sub-anm273348/sub-anm273348_ses-20150226_obj-1cv3c91_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:21,606 [    INFO] [130/148] sub-anm273348/sub-anm273348_ses-20150226_obj-efumcd_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:22,819 [    INFO] [131/148] sub-anm273348/sub-anm273348_ses-20150227_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:26,930 [    INFO] [132/148] sub-anm206177/sub-anm206177_ses-20131011_behavior+icephys.nwb: 3 issues
+2026-12-13 02:13:27,893 [    INFO] [133/148] sub-anm300169/sub-anm300169_ses-20150925_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:29,730 [    INFO] [134/148] sub-anm190964/sub-anm190964_ses-20130504_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:30,005 [    INFO] [135/148] sub-anm190964/sub-anm190964_ses-20130507_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:30,023 [    INFO] [136/148] sub-anm300169/sub-anm300169_ses-20150926_obj-qkkx4h_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:33,961 [    INFO] [137/148] sub-anm234412/sub-anm234412_ses-20140204_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:34,562 [    INFO] [138/148] sub-anm300169/sub-anm300169_ses-20150926_obj-rp0tw4_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:34,840 [    INFO] [139/148] sub-anm234412/sub-anm234412_ses-20140205_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:40,724 [    INFO] [140/148] sub-anm220470/sub-anm220470_ses-20140409_obj-bb09nm_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:42,339 [    INFO] [141/148] sub-anm231235/sub-anm231235_ses-20140129_obj-1swt3sc_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:42,541 [    INFO] [142/148] sub-anm220470/sub-anm220470_ses-20140409_obj-1huvip7_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:43,606 [    INFO] [143/148] sub-anm231235/sub-anm231235_ses-20140129_obj-z4ez73_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:43,902 [    INFO] [144/148] sub-anm231235/sub-anm231235_ses-20140131_behavior+icephys+ogen.nwb: 4 issues
+2026-12-13 02:13:43,935 [    INFO] [145/148] sub-anm275231/sub-anm275231_ses-20150303_obj-10ju18q_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:47,434 [    INFO] [146/148] sub-anm199551/sub-anm199551_ses-20130626_behavior+ecephys.nwb: 19 issues
+2026-12-13 02:13:49,234 [    INFO] [147/148] sub-anm275231/sub-anm275231_ses-20150303_obj-g3yotd_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:49,253 [    INFO] [148/148] sub-anm275231/sub-anm275231_ses-20150304_behavior+icephys+ogen.nwb: 5 issues
+2026-12-13 02:13:50,558 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1138
+By severity:
+  ERROR: 328
+  WARNING: 662
+  INFO: 148
+By validator:
+  nwbinspector: 828
+  pynwb: 162
+  dandi: 148
+By standard:
+  N/A: 828
+  NWB: 162
+  DANDI-LAYOUT: 148
+2026-12-13 02:13:50,559 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.09.30Z-4180.log
+2026-12-13 02:13:51,383 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.13.51Z-37704.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
